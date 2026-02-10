@@ -5,6 +5,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/features/WhatsAppButton";
 import { siteConfig } from "@/config/site";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800", "900"] });
 
@@ -101,6 +102,7 @@ export default function RootLayout({
           <Footer />
         </div>
         <WhatsAppButton />
+        <Analytics />
       </body>
     </html>
   );
